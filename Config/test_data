@@ -1,0 +1,96 @@
+{
+  "_comment": "Test Data for Rental Housing Automation",
+  "_author": "mksudheer090",
+  "_date": "2025-10-13 14:01:59 UTC",
+
+  "properties": {
+    "search_locations": [
+      {
+        "city": "Dallas",
+        "state": "TX",
+        "zip": "75001",
+        "expected_results": 50
+      },
+      {
+        "city": "Austin",
+        "state": "TX",
+        "zip": "78701",
+        "expected_results": 30
+      },
+      {
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77001",
+        "expected_results": 40
+      }
+    ],
+    "filters": {
+      "bedrooms": [1, 2, 3, 4],
+      "bathrooms": [1, 2, 3],
+      "price_range": {
+        "min": 500,
+        "max": 5000
+      },
+      "amenities": [
+        "Pool",
+        "Gym",
+        "Parking",
+        "Pet Friendly",
+        "Washer/Dryer"
+      ]
+    }
+  },
+
+  "tenants": {
+    "valid_applicant": {
+      "first_name": "John",
+      "last_name": "Doe",
+      "email": "john.doe@example.com",
+      "phone": "214-555-0100",
+      "ssn": "123-45-6789",
+      "dob": "01/15/1990",
+      "monthly_income": 5000,
+      "employer": "Tech Corp",
+      "employment_duration": "3 years"
+    },
+    "invalid_applicant": {
+      "first_name": "",
+      "last_name": "Smith",
+      "email": "invalid-email",
+      "phone": "123",
+      "monthly_income": 0
+    }
+  },
+
+  "lease_terms": {
+    "short_term": {
+      "duration": 6,
+      "deposit": 500,
+      "rent": 1200
+    },
+    "standard": {
+      "duration": 12,
+      "deposit": 1000,
+      "rent": 1500
+    },
+    "long_term": {
+      "duration": 24,
+      "deposit": 800,
+      "rent": 1400
+    }
+  },
+
+  "payment_methods": {
+    "credit_card": {
+      "card_number": "4111111111111111",
+      "expiry": "12/2026",
+      "cvv": "123",
+      "name": "John Doe"
+    },
+    "ach": {
+      "account_number": "123456789",
+      "routing_number": "111000025",
+      "account_type": "checking"
+    }
+  }
+}
